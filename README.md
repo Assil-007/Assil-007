@@ -1,4 +1,4 @@
-<a><img src="./barcelona.svg" width="100%" alt="Assil Regaigui — Computer Science at CY Cergy Paris Université" /></a>
+<a name="profile-banner"><img src="./barcelona.svg" width="100%" alt="Assil Regaigui — Computer Science at CY Cergy Paris Université" /></a>
 
 ## About me
 
@@ -6,7 +6,7 @@ I'm Assil, a third-year computer science student at **CY Cergy Paris Université
 
 I like being able to see what happens between two machines. In my FreeBSD labs, I use GNS3 to test routing, DNS and firewall rules. For one of my university projects, two classmates and I built a Java simulator so students could watch those rules in action.
 
-Outside networking, I build web apps and occasionally make games. The little circuit next to my name is a nod to Formula 1.
+When I'm away from my network lab, I'm usually building a web app or following Formula 1.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/assil-regaigui-4b0940280/)
 
