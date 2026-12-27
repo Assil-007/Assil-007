@@ -1,17 +1,21 @@
-<img src="./race.svg" width="100%" alt="Assil 007 — Networks, systems and security. A red single-seater racing at dusk." />
+<p align="center">
+  <img src="./barcelona.svg" width="100%" alt="Assil Regaigui — Computer Science at CY Cergy Paris Université" /><br/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cd/2024_Spanish_Grand_Prix_%2853811183158%29_%28cropped%29.jpg" width="100%" alt="Charles Leclerc driving the Ferrari SF-24 at the 2024 Spanish Grand Prix" />
+</p>
 
-## Hi, I’m Assil
+<p align="center">
+  <a href="https://www.linkedin.com/in/assil-regaigui-4b0940280/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/Assil-007?tab=repositories"><strong>Repositories ↗</strong></a>
+</p>
 
-I study computer science at **CY Cergy Paris Université**. I like following a packet from one machine to another, figuring out why it gets blocked, and building tools that make that journey easier to see.
+I’m a third-year computer science student interested in **networks and cybersecurity**. I use FreeBSD and GNS3 to build small networks and test routing, DNS and firewall rules.
 
-### Selected projects
+### Selected work
 
-**[01 / Java Network Simulator](https://github.com/Assil-007/java-network-simulator)** · `Java`  
-Follow packets across a LAN and see how firewall rules affect client–server traffic.
+[**Java Network Simulator**](https://github.com/Assil-007/java-network-simulator) · Java  
+Trace packets across a LAN and see which ones a firewall lets through.
 
-**[02 / OctoFuel](https://github.com/Assil-007/Octofuel)** · `PHP`  
-Compare fuel prices across mainland France on an interactive map using public data.
+[**OctoFuel**](https://github.com/Assil-007/Octofuel) · PHP  
+Compare fuel prices across France on a map and save your favourite stations.
 
----
-
-**In the garage** &nbsp; `C` `Java` `Python` `SQL` &nbsp; / &nbsp; `Linux` `FreeBSD` `GNS3`
+<sub>[Photo](https://commons.wikimedia.org/wiki/File:2024_Spanish_Grand_Prix_(53811183158)_(cropped).jpg) by jtstewart, cropped by Mb2437 · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · [Circuit data](https://github.com/bacinger/f1-circuits) by Tomislav Bacinger</sub>
