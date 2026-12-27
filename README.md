@@ -1,22 +1,28 @@
-<p align="center">
-  <img src="./barcelona.svg" width="100%" alt="Assil Regaigui — Computer Science at CY Cergy Paris Université" /><br/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cd/2024_Spanish_Grand_Prix_%2853811183158%29_%28cropped%29.jpg" width="100%" alt="Charles Leclerc driving the Ferrari SF-24 at the 2024 Spanish Grand Prix" />
-</p>
+<a><img src="./barcelona.svg" width="100%" alt="Assil Regaigui — Computer Science at CY Cergy Paris Université" /></a>
 
-<a href="https://www.linkedin.com/in/assil-regaigui-4b0940280/"><img align="right" src="./linkedin.svg" width="108" alt="LinkedIn" /></a>
+## About me
 
-**Networks & cybersecurity**  
-I build small networks in GNS3 and test routing, DNS and firewall rules on FreeBSD.
+I'm Assil, a third-year computer science student at **CY Cergy Paris Université** in France. My main interests are **network engineering and cybersecurity**.
 
-### Projects
+I like being able to see what happens between two machines. In my FreeBSD labs, I use GNS3 to test routing, DNS and firewall rules. For one of my university projects, two classmates and I built a Java simulator so students could watch those rules in action.
 
-[Java Network Simulator](https://github.com/Assil-007/java-network-simulator) — Follow packets through a LAN and see how a firewall filters traffic.
+Outside networking, I build web apps and occasionally make games. The little circuit next to my name is a nod to Formula 1.
 
-[OctoFuel](https://github.com/Assil-007/Octofuel) — Compare fuel prices across France and save your favourite stations.
+[Connect with me on LinkedIn](https://www.linkedin.com/in/assil-regaigui-4b0940280/)
 
-<details>
-<summary>Credits</summary>
+## Selected projects
 
-<sub>[Photo](https://commons.wikimedia.org/wiki/File:2024_Spanish_Grand_Prix_(53811183158)_(cropped).jpg) by jtstewart, cropped by Mb2437 · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · [Circuit data](https://github.com/bacinger/f1-circuits) by Tomislav Bacinger</sub>
+**[Java Network Simulator](https://github.com/Assil-007/java-network-simulator)** &nbsp; · &nbsp; `Java`  
+Follow a packet across a LAN, change a firewall rule and see whether the packet reaches its destination.
 
-</details>
+**[OctoFuel](https://github.com/Assil-007/Octofuel)** &nbsp; · &nbsp; `PHP` `REST APIs`  
+Compare fuel prices across France on an interactive map and save your favourite stations.
+
+**[TapTurtle](https://github.com/Assil-007/tap-turtle)** &nbsp; · &nbsp; `JavaScript` `PHP`  
+A rhythm typing game. Hit each letter as it crosses the line to keep your combo going.
+
+## Technical focus
+
+**Networking** &nbsp; Routing, DNS, firewall filtering and client–server communication  
+**Systems & labs** &nbsp; FreeBSD, Linux and GNS3  
+**Development** &nbsp; Java, C, PHP, JavaScript and SQL
